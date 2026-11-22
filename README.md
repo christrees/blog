@@ -1,5 +1,9 @@
 [farm](./farm/) - [food](./food/) - [fix](./fix/) - [friends](./share/) - [fun](./game/)
 
+## 2026-11-19 Thursday National Toilet Day
+- [Marching Band video](https://www.facebook.com/reel/2315335839312736)
+![cat9-NationalToiletDay-Band-Screenshot.png](./cat9-NationalToiletDay-Band-Screenshot.png)
+
 ## 2026-11-13 Friday [SpaceX Flight 15](https://www.spacex.com/launches/starship-flight-15) 
 - [Chris Photos](https://photos.app.goo.gl/r5XhoNEdKeyHPrKx9)
 - [Brad Photos](https://photos.app.goo.gl/xfzFGsXGEue7Mh5j7)
