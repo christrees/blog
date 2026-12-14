@@ -19,7 +19,7 @@
 
 
 
-!\[10min-tiachair2](./cat-workout-thaichair2.png)
+![10min-tiachair2](./cat-workout-thaichair2.png)
 
 ---
 
