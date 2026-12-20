@@ -14,7 +14,7 @@
 - https://www.spacelaunchschedule.com/viewing-locations/isla-blanca-park/
 - https://www.cameroncountytx.gov/parks-coastal-parks__trashed/parks-isla-blanca/
 - https://share.google/dbuAdMTz1kcXQoItU
-- tbd
+- 2026.12.20 [EDA-Live Starship Flight 16](https://www.youtube.com/watch?v=4JHyMzjx-o4)
 
 ## 2026-10-23/26 Farm
 - [Chris's Pictures](https://photos.app.goo.gl/xupg9Pr9c7RsDuCUA)
