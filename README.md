@@ -1,6 +1,7 @@
 [farm](./farm/) - [food](./food/) - [fix](./fix/) - [friends](./share/) - [fun](./game/) - [workout](./workout/)
 
 ## 2026-12-20/22 Lake
+- geese are in the sunset if you zoom
 
 ![frozenlake](./cat9-20261220-LakeCornelia-IMG_5562.jpg)
 
