@@ -8,6 +8,7 @@
 
 ## 2026-11-19 Thursday National Toilet Day
 - [Marching Band video](https://www.facebook.com/reel/2315335839312736)
+
 ![cat9-NationalToiletDay-Band-Screenshot.png](./cat9-NationalToiletDay-Band-Screenshot.png)
 
 ## 2026-11-18 12-02 O'Fallon
