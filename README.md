@@ -1,5 +1,9 @@
 [farm](./farm/) - [food](./food/) - [fix](./fix/) - [friends](./share/) - [fun](./game/) - [workout](./workout/)
 
+## 2026-12-20/22 Lake
+
+![frozenlake](./cat9-20261220-LakeCornelia-IMG_5562.jpg)
+
 ## 2026-12-19/20 Paint
 - [Chris Photos](https://photos.app.goo.gl/xFkeRCt9krP3qBNZ7)
 
@@ -13,7 +17,7 @@
 
 ## 2026-11-18 12-02 O'Fallon
 - [Chris Phtos](https://photos.app.goo.gl/8FJcp3ZLuFWQtgN57)
-- 
+
 ## 2026-11-13 Friday [SpaceX Flight 15](https://www.spacex.com/launches/starship-flight-15) 
 - [Chris Photos](https://photos.app.goo.gl/r5XhoNEdKeyHPrKx9)
 - [Brad Photos](https://photos.app.goo.gl/xfzFGsXGEue7Mh5j7)
