@@ -1,7 +1,16 @@
 [farm](./farm/) - [food](./food/) - [fix](./fix/) - [friends](./share/) - [fun](./game/) - [workout](./workout/)
 
+## 2026-12-19/20 Paint
+- [Chris Photos](https://photos.app.goo.gl/xFkeRCt9krP3qBNZ7)
+
+## 2026-12-04/10 Tyler Feedme (twice)
+- [Chris Photos](https://photos.app.goo.gl/P4ikTbtyqz2iKhACA)
+
 ## 2026-11-19 Thursday National Toilet Day
 - [Marching Band video](https://www.facebook.com/reel/2315335839312736)
+
+## 2026-11-18 12-02 O'Fallon
+- [Chris Phtos](https://photos.app.goo.gl/8FJcp3ZLuFWQtgN57)
 
 ![cat9-NationalToiletDay-Band-Screenshot.png](./cat9-NationalToiletDay-Band-Screenshot.png)
 
