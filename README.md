@@ -1,4 +1,4 @@
-[farm](./farm/) - [food](./food/) - [fix](./fix/) - [friends](./share/) - [fun](./game/)
+[farm](./farm/) - [food](./food/) - [fix](./fix/) - [friends](./share/) - [fun](./game/) - [workout](./workout/)
 
 ## 2026-11-19 Thursday National Toilet Day
 - [Marching Band video](https://www.facebook.com/reel/2315335839312736)
