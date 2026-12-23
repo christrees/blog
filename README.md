@@ -8,6 +8,11 @@
 ## 2026-12-19/20 Paint
 - [Chris Photos](https://photos.app.goo.gl/xFkeRCt9krP3qBNZ7)
 
+## 2026-12-14 Trink Treats
+- Mike and Julie Christmas Treats
+
+![cat9-Trink-2026-ChristmasTreat-IMG_5567](./cat9-Trink-2026-ChristmasTreat-IMG_5567.jpg)
+
 ## 2026-12-04/10 Tyler Feedme (twice)
 - [Chris Photos](https://photos.app.goo.gl/P4ikTbtyqz2iKhACA)
 
