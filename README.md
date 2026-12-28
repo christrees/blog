@@ -1,5 +1,11 @@
 [farm](./farm/) - [food](./food/) - [fix](./fix/) - [friends](./share/) - [fun](./game/) - [workout](./workout/)
 
+## 2025-12-25:28 Trees AES Renovation
+- [Chris's Pictures](https://photos.app.goo.gl/8w5jymh7zDTfxSRr6)
+
+## 2025-12-24 Klopfenstein Clan Christmas Eve
+- [Chris's Pictures](https://photos.app.goo.gl/6u2aaf97Yda4Sc3k7)
+
 ## 2026-12-20/22 Lake
 - geese are in the sunset if you zoom
 
