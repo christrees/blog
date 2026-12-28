@@ -7,6 +7,8 @@
 
 ## 2026-12-19/20 Paint
 - [Chris Photos](https://photos.app.goo.gl/xFkeRCt9krP3qBNZ7)
+- [Chris Justin yt](https://youtu.be/-SqHqszsaNU?t=433)
+- [Chris Cole yt](https://youtu.be/-SqHqszsaNU?t=2240)
 
 ## 2026-12-14 Trink Treats
 - Mike and Julie Christmas Treats
